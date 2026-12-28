@@ -1,0 +1,10 @@
+github-publish/
+.solar-work/
+*.pdf
+*.docx
+*.zip
+*.mp4
+.env
+*.mov
+.DS_Store
+20261222.txt
